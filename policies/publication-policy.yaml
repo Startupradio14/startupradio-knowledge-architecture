@@ -1,4 +1,4 @@
-policy_version: "0.1.0-draft"
+policy_version: "0.2.0-draft"
 default_action: block
 
 required_release_conditions:
@@ -62,6 +62,18 @@ blocked_publication_levels:
   - 2
   - 3
   - unknown
+
+source_completeness_guard:
+  rendered_entity_index_authoritative: false
+  absence_is_withdrawal_evidence: false
+  failed_fetch_is_withdrawal_evidence: false
+  addition_eligibility_evidence:
+    - explicit_level_1_marker
+    - approved_complete_level_1_manifest_membership
+  reduction_eligibility_evidence:
+    - explicit_withdrawal_or_non_level_1_marker
+    - approved_complete_manifest_absence_after_count_reconciliation
+  unresolved_action: preserve_approved_record_and_report
 
 automation:
   direct_default_branch_write: false

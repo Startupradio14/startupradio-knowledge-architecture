@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Completeness correction and weekly sync — 2026-11-30
+
+- Corrected the source rule: the rendered `/entities` index is a discovery view, not a complete Level I eligibility manifest; absence from it is not withdrawal evidence.
+- Restored 49 approved `main` records whose live canonical pages still explicitly identify them as public Level 1 records.
+- Kept Deutsche Bahn excluded because its live canonical page explicitly identifies it as a public Level 2 record.
+- Retained 35 additions with explicit Level 1 evidence on their canonical pages and removed 15 unresolved index-only candidates from the review branch pending explicit Level I approval.
+- The review branch now contains 134 public entity records plus the separately approved Startuprad.io and startup.radio identities (136 representations total).
+- Reviewed Startuprad.io `/llm` v4.20 updated 2026-11-30; its approved Level I identity description remains unchanged.
+- Confirmed T2 Unicorn Atlas pillar #51 remains beneath T1 pillar #41, dormant pillars remain non-routable, and the Radio.co schedule remains dynamic at https://www.startup.radio/.
+- This correction supersedes prior changelog claims that absence from the rendered hub justified withdrawal.
+
 ### Weekly sync — 2026-11-09
 
 - Synchronized the 100 Level I Basic cards currently exposed by the canonical Entity Intelligence hub.
