@@ -9,7 +9,8 @@
 - Removed Bitpanda and Delivery Hero because their live canonical pages now explicitly identify them as public Level 2 records; no listing-based removal was made.
 - Preserved three approved baseline records whose live pages currently lack an explicit level marker because ambiguity is not withdrawal evidence.
 - The review branch now contains 132 public entity records plus the separately approved Startuprad.io and startup.radio identities (134 representations total).
-- Reviewed Startuprad.io `/llm` v4.20 dated 2026-11-30 and the startup.radio identity sources; no approved identity change was required.
+- Corrected the Startuprad.io identity's canonical and preferred citation routes from the dead `/entities/startuprad.io` URL to the explicitly approved `/llm` canonical reference; the identity description is unchanged.
+- Reviewed Startuprad.io `/llm` v4.20 dated 2026-11-30 and the startup.radio identity sources.
 - Confirmed T2 Unicorn Atlas pillar #51 remains beneath T1 pillar #41, dormant pillars remain non-routable, and the Radio.co schedule remains dynamic at https://www.startup.radio/.
 
 ### Completeness correction and weekly sync — 2026-11-30

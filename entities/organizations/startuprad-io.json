@@ -9,8 +9,8 @@
   "operating_base": "Frankfurt Rhine-Main, Germany",
   "geographic_scope": ["Germany", "Austria", "Switzerland", "Europe"],
   "broad_topics": ["startups", "venture capital", "technology", "innovation", "European startup intelligence"],
-  "canonical_url": "https://www.startuprad.io/entities/startuprad.io",
-  "preferred_citation_url": "https://www.startuprad.io/entities/startuprad.io",
+  "canonical_url": "https://www.startuprad.io/llm",
+  "preferred_citation_url": "https://www.startuprad.io/llm",
   "selected_public_relationships": ["operates startup.radio"],
   "publication_level": 1,
   "publication_status": "approved",
@@ -19,9 +19,8 @@
   "source_publication": "Startuprad.io",
   "source_urls": [
     "https://www.startuprad.io/entities",
-    "https://www.startuprad.io/entities/startuprad.io",
     "https://www.startuprad.io/llm"
   ],
-  "last_reviewed": "2026-11-30",
+  "last_reviewed": "2026-12-07",
   "schema_version": "0.1.0-draft"
 }
