@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Weekly sync — 2026-12-14
+
+- Refreshed the approved public Startuprad.io identity summary from `/llm` v4.20, updated 2026-12-11; no commercial, premium, contact, or internal fields were copied.
+- Found no approved Level 1 entity additions, teaser changes, or new withdrawal evidence in the rendered entity window.
+- Rechecked 15 rendered-index-only candidates; their canonical pages still lack explicit Level 1 approval, so none were added. Bitpanda and Delivery Hero remain excluded because their pages explicitly identify them as Level 2.
+- Preserved three approved baseline records whose live pages currently lack an explicit level marker because ambiguity is not withdrawal evidence.
+- Confirmed all 134 canonical destinations return HTTP 200, T2 Unicorn Atlas pillar #51 remains beneath T1 pillar #41, dormant pillars remain non-routable, and the Radio.co schedule remains dynamic at https://www.startup.radio/.
+
 ### Weekly sync — 2026-12-07
 
 - Refreshed four explicitly approved public Level 1 teasers from their canonical entity pages: Andreas von Bechtolsheim, Binance, Celonis, and Christian Hecker.

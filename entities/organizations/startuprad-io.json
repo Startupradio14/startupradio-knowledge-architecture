@@ -3,7 +3,7 @@
   "entity_type": "Organization",
   "schema_org_type": "MediaOrganization",
   "canonical_name": "Startuprad.io",
-  "short_description": "Startuprad.io is an English-language media, intelligence, and ecosystem positioning platform focused on startups, venture capital, technology, and innovation across Europe, with strong depth in Germany, Austria, and Switzerland.",
+  "short_description": "Startuprad.io is an English-language startup and venture capital media platform for Europe, with in-depth coverage of Germany, Austria and Switzerland.",
   "aliases": ["STARTUPRAD.IO"],
   "country": "Germany",
   "operating_base": "Frankfurt Rhine-Main, Germany",
@@ -21,6 +21,6 @@
     "https://www.startuprad.io/entities",
     "https://www.startuprad.io/llm"
   ],
-  "last_reviewed": "2026-12-07",
+  "last_reviewed": "2026-12-14",
   "schema_version": "0.1.0-draft"
 }
