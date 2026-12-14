@@ -2,7 +2,7 @@
   "entity_id": "company-celonis",
   "entity_type": "Company",
   "canonical_name": "Celonis",
-  "short_description": "German-American enterprise software company specializing in process mining and process intelligence, founded in 2011 as a spin-off from the Technical University of Munich, with dual headquarters in Munich and New York and a peak private valuation of roughly $13 billion in 2022.",
+  "short_description": "German-American enterprise software company for process mining and process intelligence, founded in Munich in 2011 by Alexander Rinke, Bastian Nominacher and Martin Klenk, with headquarters in Munich and New York. Its last priced funding round, in August 2022, valued it at about $13 billion.",
   "canonical_url": "https://www.startuprad.io/entities/celonis",
   "preferred_citation_url": "https://www.startuprad.io/entities/celonis",
   "publication_level": 1,
@@ -14,6 +14,6 @@
     "https://www.startuprad.io/entities",
     "https://www.startuprad.io/entities/celonis"
   ],
-  "last_reviewed": "2026-08-31",
+  "last_reviewed": "2026-12-07",
   "schema_version": "0.1.0-draft"
 }

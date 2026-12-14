@@ -11,6 +11,16 @@
 
 Articles, episodes, third-party references, and external webpages may support provenance, but they do not independently authorize publication.
 
+## Source completeness guard
+
+The rendered `/entities` index is a discovery view, not a complete or authoritative Level I eligibility manifest.
+
+- Absence from the rendered listing, pagination, extraction, or a failed fetch is not withdrawal evidence.
+- A new public record requires either an explicit Level 1 marker on its canonical entity page or membership in an owner-approved complete Level I manifest.
+- A reduction requires either positive per-record withdrawal or non-Level-I evidence, or absence from an owner-approved complete manifest after pagination and count reconciliation.
+- If evidence is incomplete, preserve previously approved records and report the unresolved candidate without publishing or deleting it.
+- Index cards may supply allowlisted Level I teaser fields only after the record's Level I eligibility is independently established.
+
 ## Brand routing
 
 | Intent | Destination |
